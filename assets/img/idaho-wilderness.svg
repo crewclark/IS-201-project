@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 900" role="img" aria-labelledby="title desc">
+  <title id="title">Idaho mountain wilderness at sunset</title>
+  <desc id="desc">A warm western sunset over layered mountain peaks and evergreen forest.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#647d82"/>
+      <stop offset=".58" stop-color="#d09065"/>
+      <stop offset="1" stop-color="#edb879"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f5c50"/>
+      <stop offset="1" stop-color="#202d2a"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1920v900H0z"/>
+  <circle cx="1420" cy="320" r="115" fill="#f2c487" opacity=".8"/>
+  <path fill="#697b78" d="m0 554 180-130 120 86 237-251 211 266 163-164 189 187 170-206 199 214 209-130 242 174v300H0z"/>
+  <path fill="#b9c1b4" opacity=".85" d="m470 259 59-64 61 76-42-23-20 27-25-27-18 25zm425 108 105-125 91 105-61-32-37 34-28-28-34 34zm421-23 74-90 72 77-46-21-26 25-23-20-24 26z"/>
+  <path fill="#465a54" d="m0 652 243-170 158 116 238-201 225 234 183-184 206 205 218-185 225 181 224-131v383H0z"/>
+  <path fill="url(#front)" d="m0 742 212-132 172 91 194-128 166 121 201-145 188 130 225-148 192 147 190-101 180 89v234H0z"/>
+  <g fill="#202d2a">
+    <path d="m72 900 60-235 60 235zm119-62 55-210 56 210zm199 62 77-289 78 289zm148 0 50-189 51 189zm254 0 72-271 73 271zm159 0 48-183 49 183zm271 0 74-278 75 278zm166 0 48-182 49 182zm197 0 70-262 71 262z"/>
+  </g>
+  <path fill="#253530" d="M0 853q180-29 350 0t350 0 350 0 350 0 350 0 350 0 170 0v47H0z"/>
+</svg>

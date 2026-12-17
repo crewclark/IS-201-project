@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A timed Idaho fishing arcade game: cast, hook, and reel in the catch.">
+    <title>Outfitter Simulator | Crew Clark</title>
+    <link rel="stylesheet" href="css/river-rush.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="wordmark" href="index.html">Crew Clark</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="idaho-outdoors.html">Idaho Outdoors</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section class="intro">
+            <p class="kicker">Idaho river arcade</p>
+            <h1>Outfitter Simulator</h1>
+            <p>Cast for the bite, set the hook, then keep your cool when the fish runs. How many can you land before time runs out?</p>
+        </section>
+
+        <section class="arcade-layout" aria-label="River fishing arcade game">
+            <div class="arcade-card">
+                <div class="scoreboard" aria-label="Game score">
+                    <div><span>Time</span><strong><span id="time-value">45</span><small>s</small></strong></div>
+                    <div><span>Fish</span><strong id="fish-value">0</strong></div>
+                    <div><span>Score</span><strong id="score-value">0</strong></div>
+                    <div><span>Streak</span><strong id="streak-value">0</strong></div>
+                </div>
+
+                <div class="river-scene" id="river-scene" aria-hidden="true">
+                    <div class="mountain mountain-back"></div>
+                    <div class="mountain mountain-front"></div>
+                    <div class="tree-line"></div>
+                    <div class="river-water">
+                        <div class="wave wave-one"></div>
+                        <div class="wave wave-two"></div>
+                        <span class="fishing-line" id="fishing-line"></span>
+                        <span class="bobber" id="bobber">●</span>
+                        <span class="fish-splash" id="fish-splash">🐟</span>
+                        <span class="catch-flash" id="catch-flash">NICE CATCH!</span>
+                    </div>
+                </div>
+
+                <div class="arcade-console">
+                    <div class="game-message" aria-live="polite">
+                        <p class="kicker" id="phase-label">Ready at the river</p>
+                        <h2 id="game-title">Can you beat the hatch?</h2>
+                        <p id="game-copy">Start a run and watch the moving marker. Time your cast, hit the hook window, and reel without snapping the line.</p>
+                    </div>
+
+                    <div class="timing-panel" id="timing-panel" hidden>
+                        <div class="timing-caption">
+                            <span id="timing-label">CAST TIMING</span>
+                            <span id="timing-tip">Hit the gold zone</span>
+                        </div>
+                        <div class="timing-track" id="timing-track">
+                            <span class="timing-zone" id="timing-zone"></span>
+                            <span class="timing-pointer" id="timing-pointer"></span>
+                        </div>
+                    </div>
+
+                    <div class="hook-panel" id="hook-panel" hidden>
+                        <p>A fish is on the line!</p>
+                        <button class="action-button hook-button" id="hook-button" type="button">SET THE HOOK!</button>
+                        <div class="hook-window" aria-hidden="true"><span id="hook-window-bar"></span></div>
+                    </div>
+
+                    <div class="reel-panel" id="reel-panel" hidden>
+                        <div class="tension-heading"><span>LINE TENSION</span><strong id="tension-value">45%</strong></div>
+                        <div class="tension-track" role="progressbar" aria-label="Line tension" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45">
+                            <span class="tension-safe-zone"></span>
+                            <span class="tension-fill" id="tension-fill"></span>
+                        </div>
+                        <p class="reel-progress"><span id="reel-progress">Clean reels: 0 / 4</span><span id="fight-clock">10s left</span></p>
+                        <div class="reel-buttons">
+                            <button class="action-button" id="reel-button" type="button">REEL IN</button>
+                            <button class="action-button ease-button" id="ease-button" type="button">EASE LINE</button>
+                        </div>
+                    </div>
+
+                    <p class="round-feedback" id="round-feedback" aria-live="polite"></p>
+                    <div class="main-actions">
+                        <button class="action-button start-button" id="start-button" type="button">Start fishing</button>
+                        <button class="action-button cast-button" id="cast-button" type="button" hidden>CAST!</button>
+                        <button class="quiet-button" id="restart-button" type="button" hidden>New run</button>
+                    </div>
+                    <p class="keyboard-hint" id="keyboard-hint">Keyboard: Space to cast or hook; ↑ to reel; ↓ to ease line.</p>
+                </div>
+            </div>
+
+            <aside class="arcade-aside">
+                <p class="kicker">How to play</p>
+                <h2>Cast. Hook. Reel.</h2>
+                <ol class="how-to-play">
+                    <li><strong>Cast:</strong> hit the button when the marker is inside the gold zone.</li>
+                    <li><strong>Hook:</strong> tap quickly when the fish bites.</li>
+                    <li><strong>Reel:</strong> land four clean hits in the green zone. Ease the line if tension gets too high.</li>
+                </ol>
+                <div class="record-box">
+                    <span class="record-label">Personal best</span>
+                    <strong id="best-score">0</strong>
+                    <span class="record-caption">points</span>
+                </div>
+                <p class="storage-note" id="storage-note" aria-live="polite">Best score is saved in this browser.</p>
+                <p class="disclaimer">This is a fictional arcade game, not real-world fishing, weather, or safety guidance. Check current local conditions and official rules before an actual trip.</p>
+            </aside>
+        </section>
+
+        <p class="back-link"><a href="index.html">Back to Crew's home page</a></p>
+    </main>
+
+    <script src="js/river-rush.js"></script>
+</body>
+</html>
